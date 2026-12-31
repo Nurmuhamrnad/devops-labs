@@ -1,2 +1,4 @@
-#lab01.sh lab02.sh 
-bu fayllarda bir qatorli gaplar yozilgan 
+# Matnni ekranga chiqarish
+
+- lab01.sh: bolajonlarga tabrik 
+- lab02.sh: yangi yil tabrigi hamma uchun 
